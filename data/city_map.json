@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    { "id": "A", "name": "Central Station", "x": 5.0, "y": 5.0, "description": "The main railway and metro interchange in the heart of the city." },
+    { "id": "B", "name": "Tech Park", "x": 8.0, "y": 8.0, "description": "Silicon hub hosting major software companies and tech startups." },
+    { "id": "C", "name": "Residential Hub", "x": 2.0, "y": 7.0, "description": "Quiet suburbs with high-density apartment blocks and schools." },
+    { "id": "D", "name": "Shopping Mall", "x": 5.0, "y": 9.0, "description": "A bustling lifestyle plaza with retail outlets, food courts, and cinemas." },
+    { "id": "E", "name": "Airport", "x": 10.0, "y": 10.0, "description": "International airport located on the far northeastern outskirts." },
+    { "id": "F", "name": "Hospital Zone", "x": 3.0, "y": 3.0, "description": "City General Hospital, trauma centers, and medical research labs." },
+    { "id": "G", "name": "Old Town", "x": 1.0, "y": 4.0, "description": "Historical quarter with narrow streets, museums, and local markets." },
+    { "id": "H", "name": "University Campus", "x": 8.0, "y": 2.0, "description": "A spacious academic campus housing research institutes." },
+    { "id": "I", "name": "Business District", "x": 7.0, "y": 5.0, "description": "Corporate headquarters, banks, and skyscrapers." },
+    { "id": "J", "name": "Harbor Port", "x": 6.0, "y": 1.0, "description": "The industrial shipping dock and coastal marina." }
+  ],
+  "edges": [
+    { "source": "A", "target": "B", "distance": 5.0, "speed_limit": 60, "traffic_factor": 1.2, "name": "Metro Line 1" },
+    { "source": "A", "target": "C", "distance": 4.0, "speed_limit": 40, "traffic_factor": 1.5, "name": "City Link Road" },
+    { "source": "A", "target": "F", "distance": 3.0, "speed_limit": 50, "traffic_factor": 1.0, "name": "Emergency Ave" },
+    { "source": "A", "target": "I", "distance": 2.5, "speed_limit": 50, "traffic_factor": 1.8, "name": "Central Blvd" },
+    { "source": "B", "target": "E", "distance": 6.0, "speed_limit": 80, "traffic_factor": 1.1, "name": "Expressway East" },
+    { "source": "B", "target": "D", "distance": 3.5, "speed_limit": 50, "traffic_factor": 1.4, "name": "Commercial Ring" },
+    { "source": "B", "target": "I", "distance": 3.8, "speed_limit": 60, "traffic_factor": 1.3, "name": "North-East Road" },
+    { "source": "C", "target": "D", "distance": 3.0, "speed_limit": 40, "traffic_factor": 1.6, "name": "Avenue Mall" },
+    { "source": "C", "target": "G", "distance": 3.5, "speed_limit": 30, "traffic_factor": 1.1, "name": "Historic Street" },
+    { "source": "D", "target": "E", "distance": 8.0, "speed_limit": 70, "traffic_factor": 1.5, "name": "Flyer Bypass" },
+    { "source": "E", "target": "I", "distance": 9.0, "speed_limit": 90, "traffic_factor": 1.2, "name": "Airport Link Highway" },
+    { "source": "F", "target": "G", "distance": 2.0, "speed_limit": 30, "traffic_factor": 1.2, "name": "Mercy Pass" },
+    { "source": "F", "target": "J", "distance": 4.5, "speed_limit": 50, "traffic_factor": 1.1, "name": "Port Way" },
+    { "source": "F", "target": "H", "distance": 6.0, "speed_limit": 60, "traffic_factor": 1.3, "name": "Campus Connector" },
+    { "source": "G", "target": "J", "distance": 5.5, "speed_limit": 40, "traffic_factor": 1.0, "name": "Coastal Highway" },
+    { "source": "H", "target": "I", "distance": 4.2, "speed_limit": 50, "traffic_factor": 1.4, "name": "Academy Way" },
+    { "source": "H", "target": "J", "distance": 3.5, "speed_limit": 40, "traffic_factor": 1.2, "name": "Marina Road" },
+    { "source": "I", "target": "J", "distance": 5.0, "speed_limit": 60, "traffic_factor": 1.6, "name": "Finance Expressway" }
+  ]
+}
